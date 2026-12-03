@@ -41,7 +41,7 @@
     "@nestjs/swagger": "^7.3.0",
     "@nestjs/terminus": "^10.2.3",
     "@nestjs/throttler": "^6.5.0",
-    "@nestjs/typeorm": "^10.0.2",
+    "@nestjs/typeorm": "^12.0.3",
     "@nestjs/websockets": "^10.4.15",
     "@stellar/stellar-sdk": "^14.5.0",
     "@types/multer": "^2.0.0",
